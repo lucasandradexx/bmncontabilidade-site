@@ -13,6 +13,22 @@
   --color-accent:    #85b73a;
   --color-dark:      #031e30;
 
+  /* Páginas de e-books (/ebooks) */
+  --color-ebook-marinho:       #14213D;
+  --color-ebook-marinho-escuro: #0E1830;
+  --color-ebook-marinho-linha: #2A3A5E;
+  --color-ebook-tinta:         #1B2333;
+  --color-ebook-suave:         #566074;
+  --color-ebook-linha:         #DDE2EA;
+  --color-ebook-papel:         #F5F6F9;
+  --color-ebook-ambar:         #FFB547;
+  --color-ebook-ambar-forte:   #F29A1F;
+  --color-ebook-ambar-suave:   #FFF1DA;
+  --color-ebook-claro:         #E6EAF2;
+  --color-ebook-apagado:       #A9B2C4;
+  --color-ebook-positivo:      #12856B;
+  --color-ebook-negativo:      #B42318;
+
   --font-sans: "Inter", sans-serif;
 
   --animate-ken-burns:  kenBurns 6s ease-in-out infinite alternate;
@@ -47,6 +63,12 @@
     70%  { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
     100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
   }
+}
+
+/* Fontes carregadas com next/font em app/ebooks/layout.tsx */
+@theme inline {
+  --font-ebook-titulo: var(--fonte-poppins), "Segoe UI", system-ui, sans-serif;
+  --font-ebook-texto: var(--fonte-lato), "Segoe UI", system-ui, sans-serif;
 }
 
 /* ─────────────────────────────────────────

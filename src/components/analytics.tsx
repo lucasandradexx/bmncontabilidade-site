@@ -3,7 +3,8 @@
 import { useEffect } from "react";
 import Script from "next/script";
 import { usePathname } from "next/navigation";
-import { trackWhatsappClick } from "@/lib/analytics";
+import { trackConversaoGoogleAds, trackWhatsappClick } from "@/lib/analytics";
+import { WHATSAPP_NUMERO } from "@/lib/empresa";
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
@@ -23,7 +24,11 @@ export default function Analytics() {
       const link = (event.target as HTMLElement | null)?.closest<HTMLAnchorElement>(
         'a[href*="wa.me/"]'
       );
-      if (link) trackWhatsappClick(window.location.pathname);
+      if (!link) return;
+
+      trackWhatsappClick(window.location.pathname);
+      // O "compartilhar no WhatsApp" do blog também é wa.me, mas não é contato com a BMN.
+      if (link.href.includes(`wa.me/${WHATSAPP_NUMERO}`)) trackConversaoGoogleAds();
     }
 
     document.addEventListener("click", onClick);

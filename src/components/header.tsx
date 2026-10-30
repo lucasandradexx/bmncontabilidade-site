@@ -16,6 +16,7 @@ const navDepois = [
   { label: "Reforma Tributária", href: "/reforma-tributaria" },
   { label: "Atendimento Digital", href: "/atendimento-digital" },
   { label: "Blog", href: "/blog" },
+  { label: "E-books", href: "/ebooks" },
   { label: "Contato", href: "/#contato" },
 ];
 
@@ -32,7 +33,7 @@ const servicosColuna1 = servicosLinks.slice(0, metade);
 const servicosColuna2 = servicosLinks.slice(metade);
 
 const linkDesktop =
-  "text-sm font-medium text-gray-700 hover:text-secondary link-underline transition-colors duration-200";
+  "whitespace-nowrap text-[13px] xl:text-sm font-medium text-gray-700 hover:text-secondary link-underline transition-colors duration-200";
 const linkMobile =
   "block py-3 px-2 text-sm font-medium text-gray-700 border-b border-gray-100 hover:text-secondary transition-colors";
 const itemDropdown =
@@ -75,8 +76,8 @@ export default function Header() {
           </Link>
 
           {/* NAV DESKTOP */}
-          <nav className="hidden lg:flex items-center gap-8">
-            <ul className="flex items-center gap-6">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-8">
+            <ul className="flex items-center gap-4 xl:gap-6">
               {navAntes.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className={linkDesktop}>

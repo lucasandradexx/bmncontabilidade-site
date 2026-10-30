@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { SITE_URL } from "@/lib/site";
 import { SERVICOS } from "@/lib/servicos";
+import { EBOOKS } from "@/lib/ebooks";
 import { getTodosSlugs } from "@/lib/blog";
 
 const PAGINAS: { caminho: string; prioridade: number }[] = [
@@ -11,6 +12,8 @@ const PAGINAS: { caminho: string; prioridade: number }[] = [
   { caminho: "/reforma-tributaria", prioridade: 0.9 },
   { caminho: "/tecnologia", prioridade: 0.7 },
   { caminho: "/atendimento-digital", prioridade: 0.7 },
+  { caminho: "/ebooks", prioridade: 0.7 },
+  ...EBOOKS.map((ebook) => ({ caminho: `/ebooks/${ebook.slug}`, prioridade: 0.6 })),
   { caminho: "/politica-de-privacidade", prioridade: 0.2 },
   { caminho: "/termos-de-uso", prioridade: 0.2 },
 ];
