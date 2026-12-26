@@ -593,7 +593,7 @@ export const SERVICOS: Servico[] = [
   {
     slug: "regularizacao",
     titulo: "Regularização de Empresas",
-    resumo: "Coloque sua empresa em dia com o fisco e órgãos reguladores.",
+    resumo: "Assessoria contábil para colocar sua empresa em dia.",
     descricao:
       "Regularização de Empresas é o serviço voltado para negócios com pendências fiscais, cadastrais ou societárias: situações que impedem a empresa de operar plenamente, emitir certidões, participar de licitações ou até renovar o CNPJ.\n\nEssas pendências costumam se acumular silenciosamente: uma obrigação não enviada, um débito não pago, uma alteração societária não registrada. Isoladamente, cada uma parece pequena, mas juntas colocam a empresa em situação de irregularidade, com consequências que vão desde multas até o bloqueio de operações.\n\nA BMN faz o levantamento completo da situação da empresa e conduz cada etapa da regularização, junto aos órgãos competentes, até a empresa voltar a operar de forma plena.",
     icone: "regularizacao",
@@ -601,7 +601,7 @@ export const SERVICOS: Servico[] = [
     seo: {
       title: "Regularização de Empresas",
       description:
-        "Regularize pendências fiscais, cadastrais e societárias com diagnóstico completo e acompanhamento até a normalização.",
+        "Assessoria contábil para regularizar pendências fiscais, cadastrais e societárias da sua empresa, com acompanhamento dos sócios da BMN.",
     },
     beneficios: [
       "Empresa apta a operar sem restrições",
@@ -641,7 +641,7 @@ export const SERVICOS: Servico[] = [
       {
         pergunta: "Minha empresa está inapta na Receita Federal, ainda dá para regularizar?",
         resposta:
-          "Sim. É um dos cenários mais comuns que atendemos. O diagnóstico vai identificar exatamente o que precisa ser feito para reverter a situação.",
+          "Na maioria dos casos, sim, com o acompanhamento de um contador. É um dos cenários mais comuns que atendemos. O diagnóstico vai identificar exatamente o que precisa ser feito para reverter a situação.",
       },
     ],
     cta: CTA_PADRAO,

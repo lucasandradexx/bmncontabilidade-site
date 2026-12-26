@@ -7,6 +7,7 @@ import { getTodosSlugs } from "@/lib/blog";
 
 const PAGINAS: { caminho: string; prioridade: number }[] = [
   { caminho: "", prioridade: 1 },
+  { caminho: "/sobre", prioridade: 0.8 },
   { caminho: "/diagnostico-fiscal", prioridade: 0.9 },
   { caminho: "/contabilidade-estrategica", prioridade: 0.9 },
   { caminho: "/reforma-tributaria", prioridade: 0.9 },

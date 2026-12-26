@@ -86,7 +86,7 @@ export default async function ServicoPage({ params }: PageProps) {
               className="mt-6 inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-6 py-3 text-sm font-black uppercase tracking-wide text-slate-900 transition hover:bg-cyan-300"
             >
               <FaWhatsapp className="text-base" />
-              Falar no WhatsApp
+              Falar com a BMN no WhatsApp
             </a>
           </div>
         </section>

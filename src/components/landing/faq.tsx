@@ -13,7 +13,7 @@ const PERGUNTAS = [
   {
     pergunta: "O que é o Diagnóstico Fiscal gratuito?",
     resposta:
-      "Verificamos sua empresa na Receita Federal, na PGFN, na Secretaria da Fazenda e na Prefeitura e apresentamos um relatório com as pendências encontradas e os caminhos possíveis. Sem custo e sem obrigação de contratar.",
+      "Com a sua autorização, os contadores da BMN analisam a situação fiscal da sua empresa nas esferas federal, estadual e municipal e apresentam um relatório com as pendências encontradas e os caminhos possíveis. Sem custo e sem obrigação de contratar.",
   },
   {
     pergunta: "Quanto tempo leva para abrir uma empresa?",

@@ -131,7 +131,7 @@ export default function ArtigoBlog({
                   rel="noopener noreferrer"
                   className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 text-sm font-black uppercase tracking-wide text-slate-900 transition hover:bg-cyan-300"
                 >
-                  Falar no WhatsApp
+                  Falar com a BMN no WhatsApp
                 </a>
                 <Link
                   href="/diagnostico-fiscal"

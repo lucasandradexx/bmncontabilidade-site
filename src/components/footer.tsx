@@ -10,12 +10,15 @@ import {
 import { SERVICOS } from "@/lib/servicos";
 import {
   ASSINATURA_MARCA,
+  AVISO_ESCRITORIO_PRIVADO,
+  CNPJ,
   CRC_EMPRESA,
   EMAIL,
   ENDERECO_SEDE,
   HORARIO_ATENDIMENTO,
   MAPS_LINK,
   NOME_MARCA,
+  RAZAO_SOCIAL,
   RESPONSAVEL_TECNICO,
   WHATSAPP_EXIBICAO,
   waLink,
@@ -24,7 +27,7 @@ import {
 // Endereços completos (/#...) para funcionarem também nas páginas internas.
 const NAV_LINKS = [
   { label: "Início", href: "/#inicio" },
-  { label: "Sobre Nós", href: "/#sobre" },
+  { label: "Sobre a BMN", href: "/sobre" },
   { label: "Serviços", href: "/#servicos" },
   { label: "Diagnóstico Fiscal gratuito", href: "/diagnostico-fiscal" },
   { label: "Contabilidade Estratégica", href: "/contabilidade-estrategica" },
@@ -39,8 +42,6 @@ const linkClasse =
   "flex items-center gap-2 text-sm text-white/65 hover:text-secondary hover:translate-x-1 transition-all duration-200";
 
 export default function Footer() {
-  const anoAtual = new Date().getFullYear();
-
   return (
     <footer className="gradient-dark text-white/75 bg-slate-900">
       {/* ── Corpo principal ── */}
@@ -167,7 +168,7 @@ export default function Footer() {
               className="btn btn-outline flex items-center justify-center gap-2 !text-sm !px-5 !py-3 mt-3 w-full"
             >
               <FaWhatsapp className="text-base" />
-              Falar no WhatsApp
+              Falar com a BMN no WhatsApp
             </Link>
           </div>
         </div>
@@ -177,11 +178,19 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/45">
-            <p className="text-center md:text-left">
-              {anoAtual} © {NOME_MARCA} · {CRC_EMPRESA}
-            </p>
+            <div className="text-center md:text-left space-y-1">
+              <p>
+                {RAZAO_SOCIAL ?? NOME_MARCA} · CNPJ {CNPJ} · Responsável técnico:{" "}
+                {RESPONSAVEL_TECNICO?.nome}, {CRC_EMPRESA}
+              </p>
+              <p>{ENDERECO_SEDE} · {WHATSAPP_EXIBICAO}</p>
+              <p>{AVISO_ESCRITORIO_PRIVADO}</p>
+            </div>
 
-            <div className="flex items-center gap-6 flex-wrap justify-center">
+            <div className="flex items-center gap-6 flex-wrap justify-center flex-shrink-0">
+              <Link href="/sobre" className="hover:text-secondary transition-colors">
+                Sobre a BMN
+              </Link>
               <Link href="/politica-de-privacidade" className="hover:text-secondary transition-colors">
                 Política de Privacidade
               </Link>

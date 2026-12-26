@@ -15,7 +15,8 @@ import {
   Tabela,
 } from "@/components/paginas/blocos";
 import {
-  CRC_EMPRESA,
+  AVISO_ESCRITORIO_PRIVADO,
+  CNPJ,
   ENDERECO_CURTO,
   MENSAGENS_WHATSAPP,
   NOME_MARCA,
@@ -25,7 +26,7 @@ import {
 export const metadata: Metadata = {
   title: "Diagnóstico Fiscal gratuito",
   description:
-    "Verificamos sua empresa na Receita, PGFN, SEFAZ e Prefeitura e entregamos um relatório claro com pendências e caminhos. Gratuito, para todo o Brasil.",
+    "Diagnóstico fiscal gratuito feito pelos contadores da BMN: analisamos a situação da sua empresa e entregamos um relatório com pendências e caminhos.",
 };
 
 const MENSAGEM = MENSAGENS_WHATSAPP.diagnostico;
@@ -56,7 +57,7 @@ const PASSOS = [
     descricao: "E responde 4 perguntas rápidas sobre a empresa.",
   },
   {
-    titulo: "Nós consultamos os órgãos",
+    titulo: "Nossos contadores fazem a análise",
     descricao: "Com a sua autorização, por procuração eletrônica ou certificado digital.",
   },
   {
@@ -121,7 +122,7 @@ export default function DiagnosticoFiscalPage() {
         <HeroPagina
           tag="Diagnóstico Fiscal gratuito"
           titulo="Descubra a situação fiscal da sua empresa antes que ela vire problema"
-          subtitulo="Verificamos sua empresa na Receita Federal, na PGFN, na Secretaria da Fazenda do seu estado e na Prefeitura do seu município e apresentamos um relatório claro, com as pendências encontradas e os caminhos possíveis. Sem custo e sem compromisso."
+          subtitulo="Com a sua autorização, os contadores da BMN analisam a situação fiscal da sua empresa nas esferas federal, estadual e municipal e apresentam um relatório claro, com as pendências encontradas e os caminhos possíveis. Sem custo e sem compromisso."
           nota="Atendimento 100% digital para empresas de todo o Brasil."
         >
           <BotaoWhatsApp mensagem={MENSAGEM}>Quero meu diagnóstico gratuito</BotaoWhatsApp>
@@ -133,8 +134,13 @@ export default function DiagnosticoFiscalPage() {
         </Secao>
 
         {/* Bloco 3 — O que verificamos */}
-        <Secao tag="O que verificamos" titulo="Cinco frentes, um relatório">
-          <Tabela cabecalho={["Órgão", "O que é consultado"]} linhas={ORGAOS} />
+        <Secao tag="O que verificamos" titulo="O que analisamos por você">
+          <Tabela cabecalho={["Esfera", "O que é analisado"]} linhas={ORGAOS} />
+          <p className="mt-6 text-sm text-slate-600">
+            A BMN é um escritório de contabilidade privado. A consulta é feita pelos nossos
+            contadores, com procuração eletrônica ou certificado digital autorizados por você. Não
+            somos órgão público.
+          </p>
         </Secao>
 
         {/* Bloco 4 — Como funciona */}
@@ -173,7 +179,7 @@ export default function DiagnosticoFiscalPage() {
 
       {/* Rodapé da página */}
       <footer className="bg-[#031e30] px-4 py-6 text-center text-xs leading-relaxed text-white/55">
-        {NOME_MARCA} · {CRC_EMPRESA}
+        {NOME_MARCA} · CNPJ {CNPJ}
         {RESPONSAVEL_TECNICO &&
           ` · Responsável técnico: ${RESPONSAVEL_TECNICO.nome}, ${RESPONSAVEL_TECNICO.categoria}, ${RESPONSAVEL_TECNICO.crc}`}
         {" · "}
@@ -181,6 +187,8 @@ export default function DiagnosticoFiscalPage() {
         <Link href="/politica-de-privacidade" target="_blank" className="underline hover:text-white">
           Política de Privacidade
         </Link>
+        <br />
+        {AVISO_ESCRITORIO_PRIVADO}
       </footer>
 
       <WhatsAppButton mensagem={MENSAGEM} />

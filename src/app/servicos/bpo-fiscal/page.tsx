@@ -32,7 +32,7 @@ const passos = [
     numero: "1",
     titulo: "Diagnóstico Fiscal gratuito",
     descricao:
-      "Verificamos a empresa na Receita Federal, na PGFN, na Secretaria da Fazenda e na Prefeitura e apresentamos as pendências encontradas.",
+      "Com a sua autorização, os contadores da BMN analisam a situação fiscal da empresa nas esferas federal, estadual e municipal e apresentam as pendências encontradas.",
   },
   {
     numero: "2",

@@ -9,7 +9,7 @@ import { AREA_DO_CLIENTE_LINK } from "@/lib/empresa";
 
 const navAntes = [
   { label: "Início", href: "/#inicio" },
-  { label: "Sobre Nós", href: "/#sobre" },
+  { label: "Sobre", href: "/sobre" },
 ];
 
 const navDepois = [

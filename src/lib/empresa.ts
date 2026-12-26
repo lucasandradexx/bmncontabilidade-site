@@ -9,13 +9,19 @@ export const ASSINATURA_MARCA =
 
 export const CRC_EMPRESA = "CRC-PE 031433/O-9";
 
-// TODO(sócios): razão social e CNPJ (exigidos na Política de Privacidade).
-export const RAZAO_SOCIAL: string | null = null;
-export const CNPJ: string | null = null;
+export const RAZAO_SOCIAL: string | null = "BMN Contabilidade Estratégica Ltda";
+export const CNPJ: string | null = "42.213.647/0001-41";
 
-// TODO(sócios): responsável técnico, obrigatório no rodapé e em todas as peças (NBC PG 01).
-// Exemplo: { nome: "Yuri Matos", categoria: "Contador", crc: "CRC-PE 000000/O-0" }
-export const RESPONSAVEL_TECNICO: { nome: string; categoria: string; crc: string } | null = null;
+// Responsável técnico, obrigatório no rodapé e em todas as peças (NBC PG 01).
+export const RESPONSAVEL_TECNICO: { nome: string; categoria: string; crc: string } | null = {
+  nome: "Yuri Matos da Silva",
+  categoria: "Contador",
+  crc: "CRC-PE 031433/O-9",
+};
+
+// Exigido no recurso do Google Ads: deixa claro que a BMN não é órgão público.
+export const AVISO_ESCRITORIO_PRIVADO =
+  "A BMN Contabilidade Estratégica é um escritório de contabilidade privado e não tem vínculo com a Receita Federal, a PGFN ou outros órgãos públicos.";
 
 export const EMAIL = "contato@bmncontabilidade.com";
 
@@ -55,16 +61,16 @@ export const SOCIOS: Socio[] = [
     cargo: "Sócio",
     foto: "/yuri.jpg",
     objectPosition: "50% 30%",
-    registro: null,
-    bio: null,
+    registro: "Contador, CRC-PE 031433/O-9",
+    bio: "Pós-graduado em Planejamento Tributário, Finanças Empresariais e Tecnologia Contábil. Foi controller em indústrias de pescados e passou por uma das Big Four, com experiência em controladoria financeira e fiscal.",
   },
   {
     nome: "Admys Lucas",
     cargo: "Sócio",
     foto: "/lucas.jpg",
     objectPosition: "50% 22%",
-    registro: null,
-    bio: null,
+    registro: "Contador, CRC-PE 030674/O-8",
+    bio: "Pós-graduado em Auditoria e Controladoria. Atuou em escritório de contabilidade e em uma multinacional de energia solar, com experiência em auditoria e controladoria contábil.",
   },
 ];
 
